@@ -1,0 +1,25 @@
+{
+  "name": "nexa-illustrator-engine",
+  "version": "1.0.0",
+  "description": "NEXA Adobe Illustrator automation engine with 66 tools (read, create, modify, preflight, export)",
+  "type": "module",
+  "main": "dist/bundle.cjs",
+  "scripts": {
+    "build": "node -e \"require('fs').cpSync('src/jsx','dist/jsx',{recursive:true})\" && node -e \"require('esbuild').buildSync({entryPoints:['src/index.ts'],bundle:true,platform:'node',format:'cjs',outfile:'dist/bundle.cjs',define:{'import.meta.url':'_importMetaUrl'},banner:{js:'const _importMetaUrl = require(\\\"url\\\").pathToFileURL(__filename).href;'}})\"",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/bundle.cjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "p-limit": "^7.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3"
+  }
+}
