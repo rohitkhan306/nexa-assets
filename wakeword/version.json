@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "engine": "sherpa-onnx-kws-zipformer-gigaspeech-3.3M-int8",
+  "file": "sherpa_kws_nexa_v1.zip",
+  "url": "https://raw.githubusercontent.com/rohitkhan306/nexa-assets/main/wakeword/sherpa_kws_nexa_v1.zip",
+  "size_bytes": 4146817,
+  "sha256": "65ec2fa9356b1724f93b71dd728e2c326495f66a95fbd45da24202bdb2abb601",
+  "keywords": [
+    "HEY NEXA",
+    "HELLO NEXA",
+    "WAKE UP NEXA",
+    "HEY ALEXA",
+    "HELLO ALEXA"
+  ],
+  "boost": 2.0,
+  "threshold": 0.25
+}
